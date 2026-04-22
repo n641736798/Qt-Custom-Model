@@ -1,0 +1,34 @@
+# Qt specific files
+*.user
+*.user.*
+*.autosave
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+*.qrc.depends
+
+# Build directories
+build-*/
+debug/
+release/
+Debug/
+Release/
+
+# Object files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.lib
+*.a
+*.pdb
+*.ilk
+
+# Log files
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
